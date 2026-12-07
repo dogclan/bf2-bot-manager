@@ -38,7 +38,7 @@
     "@tsconfig/recommended": "1.0.13",
     "@types/gamedig": "5.0.3",
     "@types/js-yaml": "4.0.9",
-    "@types/node-cron": "3.0.11",
+    "@types/node-cron": "4.6.0",
     "@typescript-eslint/eslint-plugin": "8.51.0",
     "@typescript-eslint/parser": "8.51.0",
     "eslint": "9.39.2",
@@ -54,7 +54,7 @@
     "js-yaml": "4.1.1",
     "jsonschema": "1.5.0",
     "moment": "2.30.1",
-    "node-cron": "4.2.1",
+    "node-cron": "4.6.0",
     "tslog": "3.3.4",
     "xmlbuilder2": "4.0.3"
   }
